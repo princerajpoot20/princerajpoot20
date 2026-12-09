@@ -36,9 +36,9 @@ Here are some ideas to get you started:
 
 ### Recent Activity
 <!--RECENT_ACTIVITY:start-->
-1. 👍 Approved [#1404](https://github.com/asyncapi/studio/pull/1404#pullrequestreview-6002733383) in [asyncapi/studio](https://github.com/asyncapi/studio)<br>
-2. ⬆️ Pushed undefined commit(s) to [thulieblack/website](https://github.com/thulieblack/website)<br>
-3. 👍 Approved [#5916](https://github.com/asyncapi/website/pull/5916#pullrequestreview-5938599536) in [asyncapi/website](https://github.com/asyncapi/website)<br>
-4. ❗️ Opened issue [#1402](https://github.com/asyncapi/studio/issues/1402) in [asyncapi/studio](https://github.com/asyncapi/studio)<br>
-5. 👍 Approved [#2346](https://github.com/asyncapi/cli/pull/2346#pullrequestreview-5915548593) in [asyncapi/cli](https://github.com/asyncapi/cli)<br>
+1. ❗️ Opened issue [#3674](https://github.com/asyncapi/community/issues/3674) in [asyncapi/community](https://github.com/asyncapi/community)<br>
+2. 👍 Approved [#1404](https://github.com/asyncapi/studio/pull/1404#pullrequestreview-6002733383) in [asyncapi/studio](https://github.com/asyncapi/studio)<br>
+3. ⬆️ Pushed undefined commit(s) to [thulieblack/website](https://github.com/thulieblack/website)<br>
+4. 👍 Approved [#5916](https://github.com/asyncapi/website/pull/5916#pullrequestreview-5938599536) in [asyncapi/website](https://github.com/asyncapi/website)<br>
+5. ❗️ Opened issue [#1402](https://github.com/asyncapi/studio/issues/1402) in [asyncapi/studio](https://github.com/asyncapi/studio)<br>
 <!--RECENT_ACTIVITY:end-->
