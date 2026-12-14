@@ -37,8 +37,8 @@ Here are some ideas to get you started:
 ### Recent Activity
 <!--RECENT_ACTIVITY:start-->
 1. ⬆️ Pushed undefined commit(s) to [princerajpoot20/community](https://github.com/princerajpoot20/community)<br>
-2. ⬆️ Pushed undefined commit(s) to [princerajpoot20/community](https://github.com/princerajpoot20/community)<br>
-3. 💪 Opened PR [#5969](undefined) in [asyncapi/website](https://github.com/asyncapi/website)<br>
-4. 👍 Approved [#5966](https://github.com/asyncapi/website/pull/5966#pullrequestreview-6319537612) in [asyncapi/website](https://github.com/asyncapi/website)<br>
-5. 💪 Opened PR [#8](undefined) in [princerajpoot20/community](https://github.com/princerajpoot20/community)<br>
+2. ⬆️ Pushed undefined commit(s) to [asyncapi/website](https://github.com/asyncapi/website)<br>
+3. ⬆️ Pushed undefined commit(s) to [princerajpoot20/studio](https://github.com/princerajpoot20/studio)<br>
+4. ⬆️ Pushed undefined commit(s) to [princerajpoot20/community](https://github.com/princerajpoot20/community)<br>
+5. ⬆️ Pushed undefined commit(s) to [princerajpoot20/community](https://github.com/princerajpoot20/community)<br>
 <!--RECENT_ACTIVITY:end-->
