@@ -36,9 +36,9 @@ Here are some ideas to get you started:
 
 ### Recent Activity
 <!--RECENT_ACTIVITY:start-->
-1. 💪 Opened PR [#3683](undefined) in [asyncapi/community](https://github.com/asyncapi/community)<br>
-2. ❗️ Opened issue [#3682](https://github.com/asyncapi/community/issues/3682) in [asyncapi/community](https://github.com/asyncapi/community)<br>
-3. 💪 Opened PR [#3681](undefined) in [asyncapi/community](https://github.com/asyncapi/community)<br>
-4. ✔️ Closed issue [#7](https://github.com/princerajpoot20/community/issues/7) in [princerajpoot20/community](https://github.com/princerajpoot20/community)<br>
-5. ⬆️ Pushed undefined commit(s) to [asyncapi/website](https://github.com/asyncapi/website)<br>
+1. ✔️ Closed issue [#3684](https://github.com/asyncapi/community/issues/3684) in [asyncapi/community](https://github.com/asyncapi/community)<br>
+2. ⬆️ Pushed undefined commit(s) to [asyncapi/website](https://github.com/asyncapi/website)<br>
+3. 👍 Approved [#5993](https://github.com/asyncapi/website/pull/5993#pullrequestreview-6396337899) in [asyncapi/website](https://github.com/asyncapi/website)<br>
+4. 👍 Approved [#5994](https://github.com/asyncapi/website/pull/5994#pullrequestreview-6396206651) in [asyncapi/website](https://github.com/asyncapi/website)<br>
+5. 💪 Opened PR [#3685](undefined) in [asyncapi/community](https://github.com/asyncapi/community)<br>
 <!--RECENT_ACTIVITY:end-->
