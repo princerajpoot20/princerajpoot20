@@ -36,9 +36,9 @@ Here are some ideas to get you started:
 
 ### Recent Activity
 <!--RECENT_ACTIVITY:start-->
-1. 🔴 Requested 1 change(s) for [#6001](https://github.com/asyncapi/website/pull/6001#pullrequestreview-6431383831) in [asyncapi/website](https://github.com/asyncapi/website)<br>
-2. ❗️ Opened issue [#6000](https://github.com/asyncapi/website/issues/6000) in [asyncapi/website](https://github.com/asyncapi/website)<br>
-3. ⬆️ Pushed undefined commit(s) to [asyncapi/website](https://github.com/asyncapi/website)<br>
-4. ⬆️ Pushed undefined commit(s) to [asyncapi/website](https://github.com/asyncapi/website)<br>
+1. ✔️ Closed issue [#5990](https://github.com/asyncapi/website/issues/5990) in [asyncapi/website](https://github.com/asyncapi/website)<br>
+2. 👍 Approved [#5991](https://github.com/asyncapi/website/pull/5991#pullrequestreview-6435354739) in [asyncapi/website](https://github.com/asyncapi/website)<br>
+3. 🔴 Requested 1 change(s) for [#6001](https://github.com/asyncapi/website/pull/6001#pullrequestreview-6431383831) in [asyncapi/website](https://github.com/asyncapi/website)<br>
+4. ❗️ Opened issue [#6000](https://github.com/asyncapi/website/issues/6000) in [asyncapi/website](https://github.com/asyncapi/website)<br>
 5. ⬆️ Pushed undefined commit(s) to [asyncapi/website](https://github.com/asyncapi/website)<br>
 <!--RECENT_ACTIVITY:end-->
