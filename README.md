@@ -36,9 +36,9 @@ Here are some ideas to get you started:
 
 ### Recent Activity
 <!--RECENT_ACTIVITY:start-->
-1. ✔️ Closed issue [#6008](https://github.com/asyncapi/website/issues/6008) in [asyncapi/website](https://github.com/asyncapi/website)<br>
-2. 👍 Approved [#6030](https://github.com/asyncapi/website/pull/6030#pullrequestreview-6512804186) in [asyncapi/website](https://github.com/asyncapi/website)<br>
-3. ✔️ Closed issue [#6003](https://github.com/asyncapi/website/issues/6003) in [asyncapi/website](https://github.com/asyncapi/website)<br>
-4. 👍 Approved [#6024](https://github.com/asyncapi/website/pull/6024#pullrequestreview-6512789150) in [asyncapi/website](https://github.com/asyncapi/website)<br>
-5. ⬆️ Pushed undefined commit(s) to [Kshitij-Pandey2605/website](https://github.com/Kshitij-Pandey2605/website)<br>
+1. ⬆️ Pushed undefined commit(s) to [asyncapi/website](https://github.com/asyncapi/website)<br>
+2. ⬆️ Pushed undefined commit(s) to [Dzyamon/website](https://github.com/Dzyamon/website)<br>
+3. ✔️ Closed issue [#6008](https://github.com/asyncapi/website/issues/6008) in [asyncapi/website](https://github.com/asyncapi/website)<br>
+4. 👍 Approved [#6030](https://github.com/asyncapi/website/pull/6030#pullrequestreview-6512804186) in [asyncapi/website](https://github.com/asyncapi/website)<br>
+5. ✔️ Closed issue [#6003](https://github.com/asyncapi/website/issues/6003) in [asyncapi/website](https://github.com/asyncapi/website)<br>
 <!--RECENT_ACTIVITY:end-->
